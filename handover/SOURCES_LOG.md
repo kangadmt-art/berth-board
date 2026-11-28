@@ -2,6 +2,7 @@
 
 Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first. From v231 the header carries only the day's papers.
 
+- 29 Nov 03:37 — Mihir (no text): the team's answers (text file) — daily prediction asked of the board, the 7 questions, blank cargoes, gear by LOA, final allotment sequence → v298, RULE_BOOK 0D (declaration rule), table "Agli meeting · kaun berth chhodegi".
 - 29 Nov 00:34 — Mihir (no text): the cargo list PDF filled by his team — berths each cargo can use, geared / gearless → v297, RULE_BOOK 0C.
 - 28 Nov 19:47 — Mihir: list of dry cargoes handled, as PDF for the team (35 cargoes, 28 Oct–28 Nov, berths where worked).
 - 28 Nov 17:31 — Mihir: write the prediction rules point-wise for the team to check → Claude Doc + PDF (54 rules, 7 questions).

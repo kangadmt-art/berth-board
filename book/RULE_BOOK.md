@@ -118,6 +118,62 @@ Left blank by the team: bentonite in bulk, barite ore, manganese ore, steel slab
 
 In the engine from v297: `teamBerths(w)` gives this table and `allowedBerths(w)` uses it first; a berth named in the list remark replaces it; the loaded-draught check for export vessels still applies. Gearless is taken from the gear record (online or "(GL)" on the list); when nothing is known, a vessel over 200 m is taken as gearless.
 
+## 0D. The team's answers of 29 Nov *(Mihir's team, 29 Nov 03:37 — to the seven questions and the blank cargoes; the latest word. Text in `data/2026-11-29/`)*
+
+**The team's first point: the board itself is to give, before 10:00 every day, (1) which vessels will declare completion and by what time, (2) who will bid for HP and who will not, (3) who is ready at 30K / 25K or norm + 15 %, (4) whether an agent is going to decline a berth.** The Priority tab carries this as "Agli meeting · kaun berth chhodegi".
+
+### When a berth is counted free — the declaration rule *(replaces "the earlier of DPR pace and list ETC" of 11 Nov)*
+
+A berth is given at the 11:00 meeting only when the agent of the vessel on it **declares her completion**. The team: he works it out from the cargo left **and** the present rate, and *"if he feels she will not complete by 18:00 the next day, he generally does not declare."* The record of 27 and 28 Nov adds that he is in no hurry — all eight vessels fit this:
+
+| Vessel alongside | Counted free |
+| --- | --- |
+| Work is over before the meeting hour | from the start of that meeting's window (18:00) |
+| DPR pace **and** list ETC both fall inside a meeting's window (3 hours' margin at its end) | at the list ETC — the **later** of the two, not the earlier |
+| DPR pace inside her time, list ETC outside the window | not declared at that meeting (Safi Alfa, DSM London, 28 Nov) |
+| Past her list ETC — a 30K / 24-hours vessel | at the list ETC (Hai Nam 81) |
+| Past her list ETC — bag cargo under General | list ETC + 2 days at most (Mihir, 15 Nov) |
+| Past her list ETC — HP | list ETC + 10 hours at most (0B) |
+| Past her list ETC — anyone else | she runs on at her pace; at the first meeting held after her time is over the port can order her out (Karpathos Dawn 9 Nov, Alberta 13 Nov) — taken as the middle of that window. **Open question to the team.** |
+| No list ETC, a day's rate on the DPR | at the DPR pace |
+| No list ETC and no day's rate (project cargo) | only from the meeting by which the work should be over |
+| Coming in on the programme, not yet alongside | the norm estimate, read through the same windows |
+
+Never before the end of the programme in hand. Where the DPR day is not a day's rate (a shift day, a short day) the DPR row carries `rate` — the rate to use.
+
+### Higher productivity and the 30K line
+
+- **Salt and clay vessels bid for HP too.** The highest bid wins, so the board puts the cargo that can give 50,000 a day first — pellets, aggregates, coal, ore — and then the rest of the HP column by seniority (28 Nov: pellets and aggregates took both places past clay HP 1 and salt HP 2).
+- **Two HP places in one window:** each bidder goes to the berth that suits her — the first gives way at a berth when she can take another berth of the same window and the next bidder cannot.
+- **30K / 25K / 10K — at most 3 berths**, only against a vacant Govt or Coastal place, after SAAGAR (Project); 2 if SAAGAR (Project) has taken one. The higher quote comes first: clay stands behind the vessels that give 30K. *(Board's reading of 28 Nov — open question to the team.)*
+- **A vacant HP berth is never given to a 30K vessel.** It goes to a SAAGAR (Project) vessel when Govt and Coastal are full, else it moves to the next priority.
+- **SAAGAR (Project): at most 1 berth**, against a vacant Govt, Coastal or HP place; a Govt / Coastal vacancy is used first.
+
+### The rest of the sequence *(as in 0A, with these changes)*
+
+- **24 hours — 1 berth. With no suitable 24-hours vessel the berth moves to the next priority** — no 30K vessel there.
+- Bitumen — 1 berth; with no bitumen tanker, the 6.5K break-bulk line.
+- General — 3 berths. "Bagged max 3" is counted on the three General places only; a bag vessel in the Bitumen place holds no General place.
+- The left-over berth after General: no confirmation before the meeting — normally the senior-most ready vessel on the list that the berth suits. *(Not coded as a step of its own; the General cross-fill does this.)*
+
+### What the port does at the meeting
+
+- **Q3 — Tai Keystone (urea, Govt):** her agent declined the Govt berth on 28 Nov, so the berth went down the order. A vessel that has declined is listed as "mana kar sakti hai" (`DECLINED` in the board).
+- **Q4 —** which vessel gets which berth is decided by the port at the meeting, by policy and berth suitability.
+- **Q5 —** the port shifts a vessel alongside when no suitable berth is free for a vessel it wants to seat (28 Nov: logs CJ-13 → CJ-5, salt into CJ-13). No shift is made for a junior of a one-place line while its senior can be served in the window.
+- **Q6 —** a vacant SAAGAR bulk place: the port first looks for a suitable berth or a shift for the bulk vessel; if none can be made, the place can go to a break-bulk vessel (logs).
+
+### Cargo and gear *(adds to 0C)*
+
+| Cargo | Berths |
+| --- | --- |
+| Bentonite in bulk | CJ-4 only — never a gearless vessel |
+| Barite ore, manganese ore | as iron ore: CJ-5, 7, 8, 16 geared · CJ-7, 8, 16 gearless |
+| Bitumen tanker | CJ-3 only |
+| Steel slabs | not confirmed yet — open question |
+
+**Gear:** 225 m and above — generally gearless; 200 m and below — generally geared; 201 to 224 m hardly come (the board splits the gap at 215 m). A shore-crane need is printed in the list remark. The gear record of a vessel, where the board has it, comes first.
+
 ## 1. Priority places (in this order)
 
 - **Government — 2 places.** Every bulk fertiliser cargo is Government cargo, even when the list prints no rank. Fertiliser in bags is not. Rock phosphate is not. *(Mihir, 20 Nov)*
@@ -198,6 +254,7 @@ In the engine from v297: `teamBerths(w)` gives this table and `allowedBerths(w)`
 
 - **List ETC** is the permissible time at the norm the list prints. It is shown as printed.
 - **The port programmes a berth only on a declared completion.** Programme 28.11 gave no dry-cargo berth and printed no outward row, though three vessels would have finished inside the window by DPR pace or list ETC. The DPR pace says when a berth could come free; the meeting gives it only when the outgoing vessel's completion is declared. *(port's action, meeting of 27 Nov)*
+- **When that declaration comes — see 0D (team, 29 Nov):** the berth is counted from the meeting at which the agent can declare her; in short the later of DPR pace and list ETC, not the earlier.
 - **The real finish** is counted from the DPR: balance divided by the last 24 hours' work. The DPR's day is not a ceiling; it can be more or less the next day. *(Mihir, 11 and 19 Nov)* Two cautions *(board, 26 Nov)*: when a later list re-states the vessel's quantity (Safi Alfa, "32100 total"), the DPR balance is out of date and gives no finishing time (`noPace`); when a programme shifts a working vessel, the hours of the shift are added (`lag`).
 - A vessel with no norm (project cargo) is carried at her DPR rate once she has a full day on the sheet.
 - **Bag vessels under General** may stay two days beyond the list ETC. *(Mihir, 15 Nov)*

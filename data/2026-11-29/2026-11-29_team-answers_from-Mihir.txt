@@ -1,0 +1,102 @@
+1. Daily Berthing Prediction – Before 10:00 AM
+
+Aap Daily Berthing List aur DPR ke hisaab se apna berthing prediction prepare karke dena hai.
+
+Prediction mein ye details honi chahiye:
+
+Aaj kaun-kaun si vessels expected completion declare karegi aur kis estimated time tak?
+HP priority mein kaun si vessel bid karegi aur kaun mana karegi?
+30K/25K ya other norm + 15% priority mein kaun si vessels ready hain?
+Koi agent berth lene se mana karne wala hai kya?
+
+2. Seven Questions – Operational Clarifications
+
+Q1 – Agent expected completion kab declare karta hai?
+
+Agent vessel ke remaining cargo aur current loading/discharging rate ko consider karke estimated completion time calculate karta hai. Expected completion sirf remaining cargo quantity ke basis par decide nahi hoti, balki cargo operations complete hone mein kitna time lagega, uske basis par declare hoti hai.
+
+Agar agent ko lagta hai ki vessel next day 1800 hrs tak complete nahi hogi, toh generally woh expected completion declare nahi karta.
+
+Q2 – HP (50K) mein Salt aur Clay vessels bid karti hain?
+Haan, Salt aur Clay vessels bhi HP (50K) priority mein bid karti hain.
+
+Q3 – 28 November ko Zheng Hui (Government) ke jaane ke baad Tai Keystone (Urea) ko berth kyun nahi mili?
+Tai Keystone ke agent ne meeting mein Government priority ke under berth lene se mana kar diya tha. Isi wajah se vacant Government berth Zheng Hui ko allot ki gayi.
+
+Q4 – Ek meeting mein 2–3 berths vacant hone par kaunsi vessel ko kaunsi berth milegi, ye kaun decide karta hai?
+Ye Port meeting mein Port authority apni berthing policy aur vessel ki berth suitability ke hisaab se decide karti hai.
+
+Q5 – Port apni taraf se vessel shifting kab karta hai?
+Jab kisi vessel ke liye suitable berth available nahi hoti, toh Port zaroorat padne par existing vessel ko shift karke suitable berth generate karta hai.
+
+Example: 28 November ko Salt vessel ke liye suitable berth available nahi thi. Isliye Port ne Logs vessel ko CJ-13 se CJ-5 shift kiya aur CJ-13 par Salt vessel ko berth allot ki.
+
+Q6 – SAAGAR Bulk ki berth vacant ho, lekin Bulk vessel ke liye suitable berth available na ho toh kya hota hai?
+Port meeting mein check karta hai ki SAAGAR Bulk vessel ke liye suitable berth available hai ya existing vessel ko shift karke suitable berth generate ki ja sakti hai ya nahi.
+
+Agar Bulk vessel ke liye suitable berth available nahi hai ya suitable berth generate nahi ho sakti, toh Port meeting mein decision lekar vacant berth Break Bulk vessel (jaise Logs) ko allot kar sakta hai.
+
+Final decision Port meeting mein berth suitability aur available options check karne ke baad liya jata hai.
+
+Q7 – General priority ke baad bachi hui berth norm + 15% vessel ko milti hai. Meeting se pehle kaise pata chalega kaunsi vessel ready hai?
+Meeting se pehle exact confirmation nahi milta. Normally Daily Berthing List mein jo vessel most senior hoti hai, usko berth milne ki possibility rehti hai, subject to vessel readiness and berth suitability. Final decision meeting mein hota hai.
+
+3. Cargo-wise Berth Information
+
+Bentonite Bulk: Ye cargo CJ-4 par hi handle hota hai. Is cargo mein gearless vessel nahi hoti.
+Barite Ore: Ye vessels unhi berths par lagti hain jahan Iron Ore vessels berth karti hain.
+Manganese Ore: Ye vessels bhi unhi berths par lagti hain jahan Iron Ore vessels berth karti hain.
+Steel Slabs: Is cargo ke berth allocation ki abhi confirmation nahi hai.
+Bitumen Tanker: Bitumen Tanker sirf CJ-3 par hi berth karti hai.
+Current Situation: Abhi Barite ki 2 vessels anchorage par Ship-to-Ship (STS) transfer operation kar rahi hain.
+
+4. Geared and Gearless Vessel Identification
+
+Vessel ki LOA aur Daily Berthing List ke remarks ke basis par geared/gearless vessel identify kar sakte hain.
+225 metres ya usse zyada LOA wali vessels generally Gearless hoti hain.
+200 metres ya usse kam LOA wali vessels generally Geared hoti hain.
+Daily Berthing List mein agar kisi vessel ko Shore Crane ki requirement hai, toh uska remark diya rehta hai.
+Normally 201–224 metres LOA range mein vessels nahi hoti.
+
+5. Final Berth Allotment Sequence
+
+1. Government – 2 Berths
+Government priority mein maximum 2 vessels ko berth allot hoti hai.
+2. Coastal – 1 Berth
+Coastal priority mein 1 vessel ko berth allot hoti hai.
+3. Higher Productivity (HP) – 2 Berths
+HP priority mein maximum 2 vessels ko berth allot hoti hai.
+4. SAAGAR – 2 Berths
+SAAGAR priority mein maximum 2 vessels ko berth allot hoti hai.
+5. SAAGAR (Project) – Maximum 1 Berth
+2 SAAGAR berths allot hone ke baad agar Government, Coastal ya HP priority mein koi berth vacant rehti hai, toh woh SAAGAR (Project) ko allot ki ja sakti hai.
+
+SAAGAR (Project) mein maximum 1 berth allot ho sakti hai.
+
+Agar Government aur Coastal ki berths full hain aur HP mein berth vacant hai, toh bhi SAAGAR (Project) ko HP ki vacant berth allot ki ja sakti hai.
+
+Government/Coastal ki vacant berth ko pehle consider kiya jayega.
+
+6. 30K/25K/10K – Maximum 3 Berths
+
+SAAGAR (Project) allotment ke baad agar Government ya Coastal priority mein koi berth vacant rehti hai, toh woh 30K/25K/10K vessels ko allot ki ja sakti hai.
+
+Agar SAAGAR (Project) ko 1 berth allot hoti hai, toh 30K/25K/10K category mein maximum allocation 2 berths tak limited ho jayega.
+
+HP ki koi vacant berth is stage par allot nahi hogi. Woh next priority ke liye move karegi.
+
+7. 24 Hours – 1 Berth
+24 Hours priority mein 1 berth allot hoti hai. Agar suitable vessel available nahi hai, toh vacant berth next priority ko move ho jayegi.
+8. 8K/6.5K – 1 Berth
+Is priority mein 1 berth allot hoti hai.
+9. Steel/Project – 1 Berth
+Is priority mein 1 berth allot hoti hai.
+10. Bitumen – 1 Berth
+Bitumen priority mein 1 berth allot hoti hai. Agar suitable Bitumen Tanker available nahi hai, toh ye berth 6.5K Break Bulk priority ko allot ki ja sakti hai.
+11. General – 3 Berths
+General priority mein maximum 3 berths allot hoti hain.
+
+Common Rule
+Agar kisi bhi priority mein suitable vessel available nahi hai, toh vacant berth next priority ko move ho sakti hai, subject to the specific conditions mentioned above.
+
+Final berth allotment Port meeting mein priority, vessel seniority, readiness, berth suitability aur actual berth availability check karne ke baad decide hota hai.
