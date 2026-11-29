@@ -143,6 +143,13 @@ Never before the end of the programme in hand. Where the DPR day is not a day's 
 
 **What the night of 28 / 29 Nov showed** *(signals, 29 Nov)*: a programme gives the vessels and their priority; the harbour master can change the berth. MSC Magali left CJ-16 four hours late, so the three incoming vessels were put on the three clean berths in the order they fell vacant — Xin Bo CJ-13 (programme: CJ-16), Meghna Prestige CJ-15A (CJ-13), Pacific Apex CJ-16 (CJ-15A). A tug and barge was berthed in a three-panel gap made by warping two vessels, outside the programme: it is carried as a space berthing and holds no priority place.
 
+**What the meeting of 29 Nov showed** *(programme 30.11 — these replace the lines above where they differ)*:
+- The margin at the window's end is half an hour, not three: Xin Hai Tong 71 was declared for 17:30.
+- A slow last day does not stop a declaration when under a day's work at her norm is left and the list ETC falls inside the window: DSM London (2,463 MT left) went out at her list ETC. The 2 days for bag cargo under General hold only for a vessel with days of work left (Blue Shark was not declared).
+- A vessel far past her list ETC is taken out in the window in which that ETC falls, late in it: Manta Sena, list ETC 30 Nov 04:03, "shifting from CJ-01 to OTB, agent's request", out 14:00 with cargo left.
+- A vessel almost complete can still go undeclared: Safi Alfa (911 MT left) had no outward row and CJ-4 was not given.
+- **HP goes by the order of the HP column.** Rex (ball clay, HP 2) took the place at 50K ahead of pellets and aggregates junior to her; the "50K cargoes first" reading of 28 Nov is withdrawn. A vessel passed over for a berth she could use (Sea Postman, HP 1, twice) is entered in `NOHP`.
+
 ### Higher productivity and the 30K line
 
 - **Salt and clay vessels bid for HP too.** The highest bid wins, so the board puts the cargo that can give 50,000 a day first — pellets, aggregates, coal, ore — and then the rest of the HP column by seniority (28 Nov: pellets and aggregates took both places past clay HP 1 and salt HP 2).
