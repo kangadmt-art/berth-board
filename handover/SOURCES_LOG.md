@@ -2,6 +2,7 @@
 
 Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first. From v231 the header carries only the day's papers.
 
+- 29 Nov 16:54 — Mihir (no text): HM signal 29 Nov amendment sheet (disp 16:00) — Jumbo Kinetic out 16:45, Propel Success in at CJ-7, oil-jetty moves → v303.
 - 29 Nov 16:01 — Mihir (no text): Daily Berthing List 29.11.2026 + Programme for 30.11.2026 (TF/SH/2102) + the 11:05 signal sheet again → v302. Meeting of 29 Nov scored: 2 of 3 vessels called got a berth, at other berths.
 - 29 Nov 11:21 — Mihir: the 11:05 sheet came before the meeting; the meeting has no exact hour, it is held after 11 → v301, freeze taken back, process book section 4.
 - 29 Nov 11:15 — Mihir (no text): HM signal 29 Nov sheet, third dispatch (disp 07:00, 09:10, 11:05) — Meghna Prestige IN 10:45; OJ-1 Kruibeke IN 13:30 / Lumis OUT 15:30; OJ-5 Stolt Lind IN o/c → v300. After the meeting: call frozen as at 10:57.
