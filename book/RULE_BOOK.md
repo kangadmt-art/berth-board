@@ -128,8 +128,8 @@ A berth is given at the 11:00 meeting only when the agent of the vessel on it **
 
 | Vessel alongside | Counted free |
 | --- | --- |
-| Work is over before the meeting hour | from the start of that meeting's window (18:00) |
-| DPR pace **and** list ETC both fall inside a meeting's window (3 hours' margin at its end) | at the list ETC — the **later** of the two, not the earlier |
+| Work is over before the window opens (by about 16:00 on the meeting day) | from the start of that meeting's window (18:00) |
+| DPR pace **and** list ETC both fall inside a meeting's window (3 hours' margin at its end) | declared at that meeting — the agent waits for the **later** of the two; the hour he gives is about 4 hours after the pace finish, never later than the list ETC |
 | DPR pace inside her time, list ETC outside the window | not declared at that meeting (Safi Alfa, DSM London, 28 Nov) |
 | Past her list ETC — a 30K / 24-hours vessel | at the list ETC (Hai Nam 81) |
 | Past her list ETC — bag cargo under General | list ETC + 2 days at most (Mihir, 15 Nov) |
@@ -137,9 +137,11 @@ A berth is given at the 11:00 meeting only when the agent of the vessel on it **
 | Past her list ETC — anyone else | she runs on at her pace; at the first meeting held after her time is over the port can order her out (Karpathos Dawn 9 Nov, Alberta 13 Nov) — taken as the middle of that window. **Open question to the team.** |
 | No list ETC, a day's rate on the DPR | at the DPR pace |
 | No list ETC and no day's rate (project cargo) | only from the meeting by which the work should be over |
-| Coming in on the programme, not yet alongside | the norm estimate, read through the same windows |
+| Coming in on the programme, or alongside with a norm but no day's rate on the DPR yet | the norm estimate, read through the same windows |
 
 Never before the end of the programme in hand. Where the DPR day is not a day's rate (a shift day, a short day) the DPR row carries `rate` — the rate to use.
+
+**What the night of 28 / 29 Nov showed** *(signals, 29 Nov)*: a programme gives the vessels and their priority; the harbour master can change the berth. MSC Magali left CJ-16 four hours late, so the three incoming vessels were put on the three clean berths in the order they fell vacant — Xin Bo CJ-13 (programme: CJ-16), Meghna Prestige CJ-15A (CJ-13), Pacific Apex CJ-16 (CJ-15A). A tug and barge was berthed in a three-panel gap made by warping two vessels, outside the programme: it is carried as a space berthing and holds no priority place.
 
 ### Higher productivity and the 30K line
 

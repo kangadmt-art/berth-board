@@ -2,6 +2,8 @@
 
 Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first. From v231 the header carries only the day's papers.
 
+- 29 Nov 10:41 — Mihir (no text): DPR 29.11.2026 (PDF) + HM signal 28 Nov amendment sheet (disp 19:10, run to 01:35) + HM signal 29 Nov new & amendment sheet (disp 07:00, 09:10) → v299. Berths of programme 29.11 changed by the harbour master (Xin Bo CJ-13, Meghna Prestige CJ-15A, Pacific Apex CJ-16); tug Marigold berthed in a gap. Pre-meeting call sent 10:57.
+- 29 Nov 07:42 — Mihir (no text): the team's answers file again — identical to 03:37, nothing changed.
 - 29 Nov 03:37 — Mihir (no text): the team's answers (text file) — daily prediction asked of the board, the 7 questions, blank cargoes, gear by LOA, final allotment sequence → v298, RULE_BOOK 0D (declaration rule), table "Agli meeting · kaun berth chhodegi".
 - 29 Nov 00:34 — Mihir (no text): the cargo list PDF filled by his team — berths each cargo can use, geared / gearless → v297, RULE_BOOK 0C.
 - 28 Nov 19:47 — Mihir: list of dry cargoes handled, as PDF for the team (35 cargoes, 28 Oct–28 Nov, berths where worked).
