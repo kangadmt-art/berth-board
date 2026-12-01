@@ -19,6 +19,9 @@ const js=o=>o===null||o===undefined?'null':typeof o==='number'?String(o):typeof 
  info.V.forEach((v,i)=>{if(v.T<=NOW&&(!lastAt[v.b]||info.V[lastAt[v.b].i].T<v.T))lastAt[v.b]={i};});
  const keepLast=new Set(Object.values(lastAt).map(x=>x.i)); const drop=new Set(); 
  info.V.forEach((v,i)=>{if(v.T<=NOW&&!live.has(v.n)&&!keepLast.has(i))drop.add(idx[i]);});
+ // 1 Dec (ML Egret): a log vessel still listed in TIMBER.rows keeps her berth row — without it the Timber tab shows her as WAITING with demurrage running. Move her to TIMBER.done first.
+ {const t0=s.indexOf('const TIMBER='),r0=s.indexOf(' rows:[',t0),r1=s.indexOf('\n ],',r0);const TROWS=new Set([...s.slice(r0,r1).matchAll(/\n \{n:'([^']*)'/g)].map(m=>m[1]));
+  info.V.forEach((v,i)=>{const bn=v.n.replace(/ \(.*$/,'');if(drop.has(idx[i])&&TROWS.has(bn)){drop.delete(idx[i]);console.log('TIMBER: '+bn+' has left the berth but is still in TIMBER.rows — her berth row is KEPT. MOVE HER TO TIMBER.done (nor, mf, comm, done, out, berth, pri, ag, pcs).');}});}
  // a SALT vessel that leaves V goes into SALT_DONE first (the Salt tab's completed record)
  const sd=[];[...drop].forEach(i=>{const l=lines[i];const g=k=>{const m=l.match(new RegExp("\\b"+k+":'((?:[^'\\\\]|\\\\.)*)'"));return m?m[1]:'';};if(!/salt/i.test(g('c'))||/\best:1/.test(l))return;
   const n=g('n'),bn=n.replace(/ \(.*$/,''),mf=g('f'),qm=l.match(/\bq:([0-9.]+)/);if(s.includes("{n:'"+bn+"',")&&s.slice(s.indexOf('const SALT_DONE=[')).split('\n];')[0].includes("mf:'"+mf+"'"))return;

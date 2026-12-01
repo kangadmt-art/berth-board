@@ -23,6 +23,11 @@ const r=await p.evaluate(()=>{const S=window.__S||[];const f=window.__fmt;const 
 const tabs={};let tmb={};for(const v of ['timber','liquid','tuna','barge','priority']){const a=await p.$(`#views a[data-view="${v}"]`);if(a){await a.click();await p.waitForTimeout(700);tabs[v]=await scan();
   if(v==='timber')tmb=await p.evaluate(()=>{const g=id=>(document.getElementById(id)||{}).innerText||'';return {stats:g('tmbstats'),act:[...document.querySelectorAll('#timber tr')].map(tr=>[...tr.children].filter(td=>!td.classList.contains('sm')).map(td=>td.innerText.replace(/\s*\n\s*/g,' ; ')).join(' | ')).join('\n'),rec:[...document.querySelectorAll('#tdone tr')].map(tr=>[...tr.children].filter(td=>!td.classList.contains('sm')).map(td=>td.innerText.replace(/\s*\n\s*/g,' ; ')).join(' | ')).join('\n'),n:{act:((window.__TMB||{}).active||[]).length,rec:((window.__TMB||{}).done||[]).length}};});}}
 if(!tabs.timber){bad++;console.log('NO TIMBER TAB');}
+// 1 Dec (ML Egret): a row of TIMBER.rows with no berth entry and no waiting row, whose arrival is past, is a vessel that has SAILED — the tab would show her as waiting
+{const src=require('fs').readFileSync(process.argv[2],'utf8'),t0=src.indexOf('const TIMBER='),r0=src.indexOf(' rows:[',t0),r1=src.indexOf('\n ],',r0);
+ const rows=[...src.slice(r0,r1).matchAll(/\n \{n:'([^']*)'[^\n]*?eta:'([^']*)'/g)].map(m=>({n:m[1],eta:m[2]}));
+ const orphan=await p.evaluate(rows=>{const d=window.__dbg,bs=n=>n.replace(/ \(.*$/,''),now=Math.max(...d.V.map(v=>v.F).filter(f=>f<1e6));return rows.filter(r=>!d.V.some(v=>bs(v.n)===r.n)&&!d.W.some(w=>bs(w.n)===r.n)&&d.h(r.eta.length<8?r.eta+' 00:00':r.eta)<now).map(r=>r.n);},rows);
+ if(orphan.length){bad++;console.log('TIMBER ROWS OF VESSELS THAT HAVE SAILED — move them to TIMBER.done:',orphan.join(', '));}}
 // priority chart (v174): the tab draws inside a shadow root — innerText does not reach it, so it is scanned on its own
 const prio=await p.evaluate(()=>{const h=document.getElementById('pqtab');const sr=h&&h.shadowRoot;if(!sr)return null;const t=sr.textContent||'';
  return {bad:(t.match(/.{0,30}(undefined|NaN|null|\[object).{0,20}/g)||[]),rows:sr.querySelectorAll('#chart tr').length,atb:sr.querySelectorAll('#atb tr').length,mine:(sr.getElementById('mine')||{}).innerText||''};});

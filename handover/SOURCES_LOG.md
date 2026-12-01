@@ -2,6 +2,7 @@
 
 Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first. From v231 the header carries only the day's papers.
 
+- 1 Dec 08:37 — Mihir: "ML Egret to lag ke pura ho gaya hai" — the Timber tab showed ML Egret (and Uni Blossom) as waiting → v308: both moved to the completed record; guards in trim_board.js and check.js.
 - 1 Dec 08:01 — Mihir (08:09: "list 30 ki hi hai, kal upload nahi kar paya"): Programme for 01.12.2026 (TF/SH/2102) + Daily Berthing List 30.11.2026 as revised after the meeting + HM day signal 30 Nov as amended (disp 07:55, 08:05, 09:30) + HM signal 30 Nov evening / night sheet (disp 17:45, 18:45, 04:35) + timber desk sheet of 30 Nov 12:00 + the team's answers 2 and 3 (bag vessels under priority — no 2-day extension, OTB; steel slabs — geared only, CJ-1 to 5 and 7, 8) → v307, RULE_BOOK 0F. Meeting of 30 Nov scored: 1 of 3 right with the berth (KM Jakarta CJ-16); got also Bunun Miracle CJ-13, Kurushima CJ-4, New Joyful CJ-7. Oil jetties and Tuna turned to 1 Dec 08:00.
 - 1 Dec 07:53 — Mihir (no text): the 54-rule check sheet returned by the team (.docx; corrections on rules 1, 5, 7, 10, 21–24, 27, 29) → v306, RULE_BOOK 0E. Docx not archived (a name in its properties); text of the corrections kept.
 - 30 Nov 11:10 — Mihir (no text): Daily Berthing List 30.11.2026 + DPR 30.11.2026 (xlsx) + HM signal 30 Nov night sheet (disp 00:10, 02:40) + HM day signal 30 Nov (disp 07:55, 08:05) → v305. Pre-meeting call sent: KM Jakarta CJ-16, CD Glory CJ-13, Josco Taicang CJ-7.

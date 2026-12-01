@@ -48,6 +48,7 @@ What is done with each paper, step by step. The aim: papers go into the data boo
 
 - CBM, origin, ETA and expected berthing date of every log vessel.
 - Laytime and demurrage are counted on the desk's CBM.
+- **A log vessel that completes (DPR "COMPLETED") goes into the completed record the same day** — out of `TIMBER.rows`, into `TIMBER.done`. If it is missed, `tools/check.js` now stops the publish (1 Dec: ML Egret had shown as waiting).
 
 ## 7. After every paper
 
