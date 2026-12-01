@@ -210,6 +210,15 @@ Never before the end of the programme in hand. Where the DPR day is not a day's 
 - **A steel / project vessel still to berth, with no norm, is a bare estimate:** her berth is counted only from the meeting before which her work should be over.
 - **The vacant Bitumen place** was not given at this meeting (the one berth it could use went to steel). *Open — asked of the team.*
 
+**From programme 02.12 (the meeting of 1 Dec)**
+
+- **A programmed berthing can lapse.** Kurushima had CJ-4 on programme 01.12; Safi Alfa was not taken out at 12:00, so she never berthed. Next day the port re-seated her FIRST — under 24 hrs at CJ-13 (1,291 MT) — and gave the steel / project place to Josco Taicang at CJ-15. A vessel on yesterday's programme that has not berthed is to be carried again at the next meeting, ahead of the line.
+- **A vessel that can use a general berth leaves the clean berths to those who cannot.** Sea Postman (vacant Govt place, 30K quote, clay) was put at CJ-4 behind Safi Alfa; CJ-15A, 16, 15 and 13 went to HP, project and 24 hrs. The board: at a clean berth the first candidate stands aside when a general berth she can use frees later in the same window on a declared sailing and the next candidate has no such berth.
+- **Sea Postman loads 40,015 MT of clay at CJ-4** (a 10.5 m berth) — the board's loaded-draught step (12.5 m from 40,000 MT) was too deep for her.
+- **HP is decided by the bid, and the board cannot see the bid.** Both HP berths went at "HP(49K)" — to Feng Shou Hai and to Century Zhengzhou, the junior-most of the 30K line, past four seniors with parcels above 50,000 MT. *Open — asked of the team.*
+- **A bag vessel under General past her list ETC** (replaces the reading of the morning in this section): Blue Shark, 2 days past her ETC with 7,265 MT left, was not declared; Safi Alfa was ordered out only when the steel vessel needed CJ-4, and then stayed 46 hours past her ETC. The board counts such a vessel at her DPR pace. *Open — asked of the team.*
+- **The "revised" list of 1 Dec was identical to the morning list** — nothing to read from it that day.
+
 ## 1. Priority places (in this order)
 
 - **Government — 2 places.** Every bulk fertiliser cargo is Government cargo, even when the list prints no rank. Fertiliser in bags is not. Rock phosphate is not. *(Mihir, 20 Nov)*
