@@ -13,6 +13,8 @@ What is done with each paper, step by step. The aim: papers go into the data boo
 - At-berth sheet: who is alongside, panels, made fast, commenced, norm, list ETC.
 - Waiting sheet: every waiting vessel with her ranks, readiness and remarks. "B'TODAY" and an X in the rank columns mean she is being berthed.
 - Expected sheet: ETA of vessels not yet arrived.
+- **Expected sheet — carry the flags too (1 Dec):** a vessel on the expected sheet with a "Y" in a priority column AND a readiness hour printed stands in that line (last, behind the numbered vessels). `tools/examples/2026-12-01_prog_01-12_revised_list_v307_a.py` does it; it also rebuilds the `ETA` map and the reporting hours (`REP`) from the list, and adds new names.
+- **The list as revised after the meeting** shows who joined a line after the meeting (30 Nov: Sea Postman and Tomkar joined the 24-hours line; New Joyful and Zheng Hui the 30K line). Read it against the morning list — the differences are tomorrow's bidders.
 - New vessel: add her record, and look up her gear once.
 - A vessel that has left the list has sailed; her exact hour comes from the DPR.
 

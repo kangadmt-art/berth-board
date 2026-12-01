@@ -193,6 +193,23 @@ Never before the end of the programme in hand. Where the DPR day is not a day's 
 - **30K / 25K / 10K (rule 27):** against a vacant Government, Coastal or 24-hours place; cargo type does not rank the line — the senior eligible vessel by her rank in the list, subject to berth, cargo and equipment. The "clay behind" reading is withdrawn.
 - **Seniority (rule 29):** the list rank, kept in order of arrival. A ready vessel berths ahead of an earlier one that is not ready, but nobody's seniority changes.
 
+## 0F. The team's answers of 1 Dec and what programme 01.12 showed *(team, 1 Dec 08:01 — answers 2 and 3; programme 01.12 of 30 Nov; the latest word. Text in `data/2026-12-01/`)*
+
+**From the team**
+
+- **Bag vessel berthed under a priority (answer 2):** she gets **no 2-day extension**. If she does not complete, she is **shifted to OTB** and loads the rest at anchorage by barge. Sometimes, when the port sees the balance can be finished with 6–7 hours more, it gives that extension as a special case. (Manta Sena, 6.5K, went to OTB at 14:00 on 30 Nov with cargo left.) The board: a priority bag vessel is out at her list ETC; only when the DPR pace finishes within about 6 hours of it does she stay to complete.
+- **Bag vessel under General:** the 2-day extension stands (Mihir, 15 Nov). Seen twice — North Gate (list ETC 18 Nov 01:20, out 19 Nov 09:50) and Safi Alfa (list ETC 30 Nov 01:58, programme out 1 Dec 12:00): **her completion is declared at the first meeting held after the list ETC has passed, and she goes out about midday of that programme** — never more than 2 days past the list ETC, and earlier if the DPR pace finishes earlier.
+- **Steel slabs (answer 3):** come only in **geared** vessels; berths **CJ-1 to 5 and CJ-7, 8**. (Adds to the cargo table of 0C.)
+
+**From programme 01.12 (the meeting of 30 Nov)**
+
+- **24 hours — one berth in each programme.** Bunun Miracle was given CJ-13 under "24 HRS" from the morning of 1 Dec while Princess Manissa (24 hrs) lies at CJ-7 till 17:45 — as Mettle Star / Orion on 7 Nov. The 24-hours place counts as free when its vessel sails inside the same window. This is for the 24-hours place only; for every other group Mihir's rule of 22 Nov stands (a place is free when its vessel has sailed). *Open — asked of the team.*
+- **A 30K / 25K vessel on the 24-hours berth is held to her quote**, not to 24 hours (0E, rule 7). A true 24-hours vessel is counted out 24 hours after berthing, from the day she berths.
+- **"Y" with a readiness hour stands in the line** — behind every numbered vessel, from that hour. Kurushima was on the expected sheet (STL "Y", readiness 30 Nov 19:00) and got the steel place. "Y" with readiness N/A does not count.
+- **A place waits for a senior only when she really gets a berth in that window.** Josco Taicang (STL 1) could have used CJ-7, CJ-13 or CJ-16, but they went to SAAGAR, 24 hrs and HP; the steel place then went to the vessel CJ-4 suited. The board runs the window once, and holds the place only if that run seats the senior. *Why Josco Taicang could not take CJ-4 — asked of the team.*
+- **A steel / project vessel still to berth, with no norm, is a bare estimate:** her berth is counted only from the meeting before which her work should be over.
+- **The vacant Bitumen place** was not given at this meeting (the one berth it could use went to steel). *Open — asked of the team.*
+
 ## 1. Priority places (in this order)
 
 - **Government — 2 places.** Every bulk fertiliser cargo is Government cargo, even when the list prints no rank. Fertiliser in bags is not. Rock phosphate is not. *(Mihir, 20 Nov)*
