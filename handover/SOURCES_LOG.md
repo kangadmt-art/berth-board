@@ -2,6 +2,7 @@
 
 Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first. From v231 the header carries only the day's papers.
 
+- 1 Dec 07:53 — Mihir (no text): the 54-rule check sheet returned by the team (.docx; corrections on rules 1, 5, 7, 10, 21–24, 27, 29) → v306, RULE_BOOK 0E. Docx not archived (a name in its properties); text of the corrections kept.
 - 30 Nov 11:10 — Mihir (no text): Daily Berthing List 30.11.2026 + DPR 30.11.2026 (xlsx) + HM signal 30 Nov night sheet (disp 00:10, 02:40) + HM day signal 30 Nov (disp 07:55, 08:05) → v305. Pre-meeting call sent: KM Jakarta CJ-16, CD Glory CJ-13, Josco Taicang CJ-7.
 - 29 Nov 23:01 — Mihir (no text): HM signal 29 Nov night sheet, two photos (disp 17:20; 17:20 + 19:40) — Zheng Run out 06:00, Tai Keystone in CJ-8; oil-jetty moves → v304.
 - 29 Nov 16:54 — Mihir (no text): HM signal 29 Nov amendment sheet (disp 16:00) — Jumbo Kinetic out 16:45, Propel Success in at CJ-7, oil-jetty moves → v303.

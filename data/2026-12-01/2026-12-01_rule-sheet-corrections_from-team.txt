@@ -1,0 +1,109 @@
+Team's corrections to 'Berth Board — Rules used for berthing prediction (for team check)', received from Mihir 1 Dec 2026 07:53. Only the rules with something written in the Correction column; all other rules and Q1–Q7 were left blank.
+
+### 1
+RULE: The board reads four port papers: the daily berthing list (07:00), the berthing programme (after the 11:00 meeting), the DPR, and the Harbour Master signal sheets.
+RW: 
+CORR: The board should read the port paper below.
+1) DPR (for check balance cargo and prediction of completion)
+2) Daily berthing list (for which vessels can berth prediction)
+3) berthing program (after 1100 meeting) (to check with your prediction and update in your records)
+4) daily berthing list (after 1100 meeting) (to check the latest update made in the meeting to update your records)
+5) signal movement (cross check the program and records if any change after issuance of the program)
+
+### 5
+RULE: The list prints a vessel's berth as programmed, not always where she really is. The signal sheet and DPR show the real position.
+RW: 
+CORR: Meri advice hai ki berth prediction ke liye Daily Berthing List use karein, lekin actual berth availability aur next berthing prediction calculate karte waqt Signal Sheet aur DPR se cross-check zaroor karein
+
+### 7
+RULE: Places are filled in this order: Government 2, Coastal 1, Higher Productivity 2, SAAGAR 2, 24 hours 1, 8K/6.5K 1, Steel/Project
+1, Bitumen 1, General 3.
+RW: 
+CORR: Final berth allotment sequence
+Government – 2
+Coastal – 1
+Higher Productivity (HP) – 2
+SAAGAR – 2
+SAAGAR (Project) – Maximum 1. After allotting 2 SAAGAR berths, if any berth remains vacant under Government, Coastal or HP priority, one vacant berth may be allotted to SAAGAR (Project). Maximum 1 berth is permitted under this category.
+30K/25K/10K – Maximum 3. Any remaining vacant berths under Government or Coastal priority, after allotting SAAGAR (Project), shall be allotted to 30K/25K/10K vessels. If SAAGAR (Project) receives 1 berth, the maximum allocation under this category will be reduced to 2 berths. Any vacant HP berth shall remain un-allotted at this stage and move to the next priority.
+24 Hours Priority – 1 Berth: If no suitable vessel is available under 24 Hours Priority, the vacant berth may be allotted to the next eligible priority.
+30K / 25K / 10K – Maximum 1 Berth: Maximum one vessel from 30K / 25K / 10K category may be allotted a vacant berth against the 24 Hours Priority. Once this berth is allotted to a 30K / 25K / 10K vessel, the 24 Hours Priority slot shall be considered FULL, and no further vessel shall be allotted against this slot. Important clarification: 30K / 25K / 10K vessel ko 24 Hours Priority ke against maximum 1 berth hi milega. Ek baar allotment hone ke baad us slot par 24 Hours ya 30K / 25K / 10K ki doosri vessel consider nahi hogi.
+8K/6.5K – 1.
+Steel/Project – 1.
+Bitumen – 1. If no suitable vessel is available, the berth shall be allotted to 6.5K Break Bulk priority.
+General – 3.
+Common Rule: If no suitable vessel is available under any priority, the vacant berth shall move to the next priority, subject to the specific conditions mentioned above.
+
+### 10
+RULE: When a vessel leaves, her place goes to the next vessel of the same priority (24 hours for 24 hours, General for General).
+RW: 
+CORR: If no suitable vessel is available under any priority, the vacant berth shall move to the next priority
+
+### 21
+RULE: HP is given at 50,000 MT a day ("HP(50K)"). The board takes it that pellets, aggregates, coal and ore vessels take HP. Salt and clay vessels do not; they take a vacant Government place at 30K.
+RW: 
+CORR: HP (High Productivity) – Berthing Rules
+1. Any cargo vessel with a minimum parcel size of 40,000 MT is eligible for HP bidding, irrespective of cargo type.
+2. Bidding starts from 40,000 MT/day and can go up to a maximum of 50,000 MT/day. A vessel can bid up to its parcel size, subject to the 50K maximum.
+3. Maximum 2 vessels can get HP berths in one meeting.
+4. Highest bid gets first preference. If multiple vessels offer the same bid, seniority decides the preference.
+5. If only one vessel qualifies for HP, the second vacant berth goes to the next priority.
+
+### 22
+RULE: Among the vessels that can take HP, the senior one in the HP column gets it.
+RW: 
+CORR: HP (High Productivity) – Berthing Rules
+1. Any cargo vessel with a minimum parcel size of 40,000 MT is eligible for HP bidding, irrespective of cargo type.
+2. Bidding starts from 40,000 MT/day and can go up to a maximum of 50,000 MT/day. A vessel can bid up to its parcel size, subject to the 50K maximum.
+3. Maximum 2 vessels can get HP berths in one meeting.
+4. Highest bid gets first preference. If multiple vessels offer the same bid, seniority decides the preference.
+5. If only one vessel qualifies for HP, the second vacant berth goes to the next priority.
+
+### 23
+RULE: An HP vessel is taken to work at 50,000 MT a day and to leave on time. (The 6 to 10 hours extra the port gives is not counted.)
+RW: 
+CORR: HP (High Productivity) – Berthing Rules
+1. Any cargo vessel with a minimum parcel size of 40,000 MT is eligible for HP bidding, irrespective of cargo type.
+2. Bidding starts from 40,000 MT/day and can go up to a maximum of 50,000 MT/day. A vessel can bid up to its parcel size, subject to the 50K maximum.
+3. Maximum 2 vessels can get HP berths in one meeting.
+4. Highest bid gets first preference. If multiple vessels offer the same bid, seniority decides the preference.
+5. If only one vessel qualifies for HP, the second vacant berth goes to the next priority.
+(The 6 to 10 hours extra the port gives is not counted)
+
+### 24
+RULE: SAAGAR has 2 places: 1 for bulk and 1 for break bulk (logs, bags, steel). Each goes by the SGR rank.
+RW: 
+CORR: SAAGAR Priority – 2 Berth Allotment Rules
+SAAGAR Bulk: Normally 1 berth is allocated for Bulk Cargo vessels.
+SAAGAR Break Bulk: Normally 1 berth is allocated for Break Bulk Cargo vessels, mainly Logs.
+3. Vacancy allotment rules
+Case 1 – One slot becomes vacant
+If one slot becomes vacant, the Port will check which SAAGAR category is presently occupying the other berth. The vacant slot will normally be allotted to the other category.
+Example:
+MV AG VARVARA – SAAGAR Break Bulk (Working).
+MV XIN BO – SAAGAR Bulk (Going today).
+In this case, SAAGAR Break Bulk remains occupied, so the vacant slot will be allotted to the next eligible SAAGAR Bulk vessel.
+Case 2 – Bulk vessel is not available
+If SAAGAR Break Bulk has one vessel working and the SAAGAR Bulk slot becomes vacant, but no eligible SAAGAR Bulk vessel is available, the vacant Bulk slot will be allotted to the senior SAAGAR Break Bulk vessel.
+In this situation, both berths can be occupied by Break Bulk vessels.
+Case 3 – Break Bulk vessel is not available
+If SAAGAR Bulk has one vessel working and the SAAGAR Break Bulk slot becomes vacant, but no eligible SAAGAR Break Bulk vessel is available, the vacant Break Bulk slot will be allotted to the next eligible SAAGAR Bulk vessel
+
+Case 4 – Both slots are vacant
+If both slots are vacant and vessels from both categories are waiting for the next day's movement, the vessel having higher seniority in the Daily Berthing List will get the first available berth. if both SAAGAR slots are vacant and no eligible SAAGAR Bulk or Break Bulk vessel is available, then both SAAGAR berths will remain vacant
+
+### 27
+RULE: 30K/25K/10K
+RW: 
+CORR: 30K / 25K / 10K Line (Against Government, Coastal or 24 Hours Priority)
+When a berth becomes available against Government, Coastal or 24 Hours priority, vessels in the 30K / 25K / 10K line are considered according to their applicable priority, eligibility and seniority.
+Cargo type does not automatically determine seniority. Clay, Salt, Pellets and Aggregates are considered under the applicable rules.
+The senior eligible vessel gets the berth.
+Seniority is determined by the vessel's rank in the Daily Berthing List.
+A vessel must also satisfy the applicable berth, cargo and equipment requirements.
+
+### 29
+RULE: Seniority is by the rank printed in the list. A ready vessel is senior to one that arrived earlier but is not ready. A vessel whose holds are not ready keeps her seniority.
+RW: 
+CORR: Seniority Daily Berthing List mein diye gaye rank ke hisab se decide hogi, jo vessels ke arrival sequence (first to last) ke hisab se maintain hoti hai. Jo vessel ready hai, usko pehle berth milegi, chahe usse pehle aayi hui vessel abhi ready na ho. Lekin kisi bhi vessel ki original seniority change nahi hogi; woh arrival sequence ke hisab se hi maintain rahegi.
+

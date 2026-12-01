@@ -29,6 +29,7 @@ What is done with each paper, step by step. The aim: papers go into the data boo
 
 ## 4. Movement programme (after the 11:00 meeting)
 
+- **Ask for the list as revised after the meeting** *(team, 1 Dec)*: it shows what the meeting changed and is the fifth paper the team wants the board to read.
 - **The meeting has no exact hour — it is held some time after 11:00** *(Mihir, 29 Nov 11:21)*. A paper sent on the meeting day counts as "before the meeting" unless it is the programme, a list revised after the meeting, an afternoon or evening signal sheet, or Mihir says the meeting is over. Only then is the call frozen (`CALL_FROZEN` + `MEET_HELD=true`); the clock alone does not freeze it.
 
 - Who berths and who sails in the window 18:00 to 18:00.

@@ -183,6 +183,16 @@ Never before the end of the programme in hand. Where the DPR day is not a day's 
 
 **Gear:** 225 m and above — generally gearless; 200 m and below — generally geared; 201 to 224 m hardly come (the board splits the gap at 215 m). A shore-crane need is printed in the list remark. The gear record of a vessel, where the board has it, comes first.
 
+## 0E. The team's corrections to the 54-rule sheet *(1 Dec 07:53 — rules 1, 5, 7, 10, 21–24, 27, 29 corrected, the rest left blank; the latest word. Text in `data/2026-12-01/`)*
+
+- **Papers (rule 1):** five, each for a purpose — DPR (cargo left, when she completes) · daily list (who can berth) · programme after the meeting (check the prediction, update the record) · **the daily list as revised after the meeting** (what the meeting changed) · signal movements (what changed after the programme). The list is the base for the prediction; berth availability is cross-checked on signal and DPR (rule 5).
+- **Sequence (rule 7):** as 0D, with one change — **one 30K / 25K / 10K vessel may take a vacant 24-hours berth; the slot is then full** (no second vessel, 24-hours or 30K, against it). The earlier "no 30K vessel on the 24-hours berth" is withdrawn.
+- **A place with no suitable vessel moves to the next priority (rule 10).**
+- **HP (rules 21–23):** any cargo; parcel of 40,000 MT or more. The bid starts at 40,000 a day and goes up to 50,000; **a vessel can bid only up to her parcel size**. Highest bid first; equal bids by seniority. At most 2 HP berths in a meeting; with only one bidder the second berth goes to the next priority. The board orders the HP line by min(parcel, 50,000), then by the column. (Sea Postman, 40,015 MT, cannot match 50K — that is why HP 1 was passed over twice.)
+- **SAAGAR (rule 24):** normally 1 bulk + 1 break bulk (mainly logs). **Case 1 — one place falls vacant: it goes to the category that is not alongside** (logs working, a bulk vessel leaves → the next eligible SAAGAR bulk vessel). **Case 2 — no eligible bulk vessel: the senior break-bulk vessel takes it** (both places can then be logs). **Case 3 — the reverse.** **Case 4 — both vacant: the senior vessel on the list takes the first berth; with no eligible vessel both stay vacant.** The board holds a vacated bulk place for a ready bulk vessel when a berth she can use comes free in the window.
+- **30K / 25K / 10K (rule 27):** against a vacant Government, Coastal or 24-hours place; cargo type does not rank the line — the senior eligible vessel by her rank in the list, subject to berth, cargo and equipment. The "clay behind" reading is withdrawn.
+- **Seniority (rule 29):** the list rank, kept in order of arrival. A ready vessel berths ahead of an earlier one that is not ready, but nobody's seniority changes.
+
 ## 1. Priority places (in this order)
 
 - **Government — 2 places.** Every bulk fertiliser cargo is Government cargo, even when the list prints no rank. Fertiliser in bags is not. Rock phosphate is not. *(Mihir, 20 Nov)*
