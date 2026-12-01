@@ -2,6 +2,7 @@
 
 Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first. From v231 the header carries only the day's papers.
 
+- 1 Dec 23:08 — Mihir (no text): HM signal 1 Dec afternoon sheet (disp 14:55 / 15:25 / 17:50) + HM signal 2 Dec night sheet (disp 18:55 / 22:00) → v311. HM change: Jiaxin IN CJ-15A 23:45, Feng Shou Hai IN CJ-16; Century Zhengzhou on no sheet.
 - 1 Dec 15:01 — Mihir (no text): Programme for 02.12.2026 (TF/SH/2102) + Daily Berthing List 01.12.2026 "_1" (identical to the morning list) + HM signal 1 Dec with rows 4–9 added (Stolt Lind RT OUT 14:30 → Zahra OJ-5; Nobler RT OUT 15:15 → GC Argon OJ-2; Princess Manissa OUT 17:45 → New Joyful CJ-7) + trade notice IT/RA/Safety/1760 dt 01.12.2026 (two-wheeler restriction put off to 01.04.2027) → v310. Meeting of 1 Dec scored: 0 of 5 with the berth; Sea Postman and Feng Shou Hai right vessel and group, other berth.
 - 1 Dec 09:54 — Mihir (no text): Daily Berthing List 01.12.2026 + DPR 01.12.2026 (xlsx) + HM signal 1 Dec (disp 06:45: Sura RT OUT 08:45 OJ-6, Ishaan IN OJ-4, No.5 Ocean Pioneer OUT 10:00) + the 30 Nov night sheet as amended (OJ-4 moves postponed) → v309. Call for the meeting of 1 Dec sent before the meeting: Sea Postman CJ-15A, Feng Shou Hai CJ-16, Jiaxin CJ-15, Tomkar CJ-13, Glimlit CJ-14.
 - 1 Dec 08:37 — Mihir: "ML Egret to lag ke pura ho gaya hai" — the Timber tab showed ML Egret (and Uni Blossom) as waiting → v308: both moved to the completed record; guards in trim_board.js and check.js.
