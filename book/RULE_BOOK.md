@@ -219,6 +219,18 @@ Never before the end of the programme in hand. Where the DPR day is not a day's 
 - **A bag vessel under General past her list ETC** (replaces the reading of the morning in this section): Blue Shark, 2 days past her ETC with 7,265 MT left, was not declared; Safi Alfa was ordered out only when the steel vessel needed CJ-4, and then stayed 46 hours past her ETC. The board counts such a vessel at her DPR pace. *Open — asked of the team.*
 - **The "revised" list of 1 Dec was identical to the morning list** — nothing to read from it that day.
 
+## 0G. What programmes 04.12 and 06.12 taught (written 6 Dec)
+
+The papers of 3 to 5 Dec reached the board together on 6 Dec. Only the meeting of 3 Dec had a call sent before it: **2 of 4 right with the berth** (CD Glory CJ-5, Dariya Priya CJ-7).
+
+1. **A vessel with under a day's work left at the meeting is declared, even if her list ETC is later.** Held: AG Varvara was declared on programme 04.12 a day ahead of her list ETC. The rule stays in the engine.
+2. **The harbour master still changes berths after the programme.** On 4 Dec three of six: CD Glory CJ-5 → CJ-13, Deniz ID CJ-16 → CJ-5, Gutian Trust CJ-13 → stayed at CJ-16. The board cannot call this; the score is kept against the programme.
+3. **HP is a bid, not a rank.** On programme 06.12 Lem Gladiolus (HP 5) took the HP berth at 50K while Boa (HP 1) took the Govt place at 30K the same day; Century Zhengzhou (2), Eternal Stars (3) and Jen LR (4) got nothing. Who bids is still the open question for the team.
+4. **A salt vessel can be listed under COASTAL.** Patmos John (salt 54,850 MT, on the 30K line) is at CJ-14 under COASTAL on list 05.12. Why is not known (programme 05.12 has not come).
+5. **The GFPL berth (CJ-9) takes vessels outside the priority lines.** After Propel Fortune (pellets), Blue Cecil (timber logs) went there two days after arrival. The board does not project CJ-9 or CJ-10.
+6. **The port shifts a working vessel to free the berth another cargo needs.** Dariya Priya (logs) goes CJ-7 → CJ-16 so that Magda P (fertiliser, Govt) gets CJ-7; Katerina K went CJ-6 → CJ-15A; Glimlit CJ-14 → CJ-4. The vessel keeps her priority and her ETC.
+7. **A 24-hours vessel with cargo left goes back on the waiting sheet** with her 6.5K and General numbers (Star Unity: 10,431 MT in 24 hours, 31,569 left).
+
 ## 1. Priority places (in this order)
 
 - **Government — 2 places.** Every bulk fertiliser cargo is Government cargo, even when the list prints no rank. Fertiliser in bags is not. Rock phosphate is not. *(Mihir, 20 Nov)*

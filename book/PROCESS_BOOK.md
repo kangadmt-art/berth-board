@@ -84,3 +84,7 @@ For every timber vessel, when she first appears: find her load port from public 
 What Mihir wants on the Timber tab is the **country** the cargo comes from (28 Nov); the port is secondary — fill `from` first, `lp` when known.
 
 Timber tab (Mihir, 28 Nov 17:09): the country only — no port name.
+
+### When several days of papers come together (6 Dec)
+
+Do not replay each day. Put the newest list and the newest DPR on the board, take the sailing hours of the days in between from the DPRs (their remarks and the sailing table), and mark every move that has no signal sheet as an estimate. Score only the meetings for which a call was sent before the meeting; the others get a row in the meeting log with no call. Rebuild the oil-jetty and Tuna blocks from the newest list in one go instead of turning each jetty.
