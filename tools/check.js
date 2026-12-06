@@ -26,7 +26,7 @@ if(!tabs.timber){bad++;console.log('NO TIMBER TAB');}
 // 1 Dec (ML Egret): a row of TIMBER.rows with no berth entry and no waiting row, whose arrival is past, is a vessel that has SAILED — the tab would show her as waiting
 {const src=require('fs').readFileSync(process.argv[2],'utf8'),t0=src.indexOf('const TIMBER='),r0=src.indexOf(' rows:[',t0),r1=src.indexOf('\n ],',r0);
  const rows=[...src.slice(r0,r1).matchAll(/\n \{n:'([^']*)'[^\n]*?eta:'([^']*)'/g)].map(m=>({n:m[1],eta:m[2]}));
- const orphan=await p.evaluate(rows=>{const d=window.__dbg,bs=n=>n.replace(/ \(.*$/,''),now=Math.max(...d.V.map(v=>v.F).filter(f=>f<1e6));return rows.filter(r=>!d.V.some(v=>bs(v.n)===r.n)&&!d.W.some(w=>bs(w.n)===r.n)&&d.h(r.eta.length<8?r.eta+' 00:00':r.eta)<now).map(r=>r.n);},rows);
+ const orphan=await p.evaluate(rows=>{const d=window.__dbg,bs=n=>n.replace(/ \(.*$/,''),now=Math.max(...d.V.map(v=>v.F).filter(f=>f<1e6));return rows.filter(r=>!d.V.some(v=>bs(v.n)===r.n)&&!d.W.some(w=>bs(w.n)===r.n)&&d.h(r.eta.length<8?r.eta+' 00:00':r.eta)<now-120)/* 5 days' margin: a vessel only on the timber desk's sheet (not yet on the DPA list) is not a sailed one */.map(r=>r.n);},rows);
  if(orphan.length){bad++;console.log('TIMBER ROWS OF VESSELS THAT HAVE SAILED — move them to TIMBER.done:',orphan.join(', '));}}
 // priority chart (v174): the tab draws inside a shadow root — innerText does not reach it, so it is scanned on its own
 const prio=await p.evaluate(()=>{const h=document.getElementById('pqtab');const sr=h&&h.shadowRoot;if(!sr)return null;const t=sr.textContent||'';

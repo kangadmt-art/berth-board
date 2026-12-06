@@ -2,6 +2,7 @@
 
 Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first. From v231 the header carries only the day's papers.
 
+- 6 Dec 12:44 — Mihir ("yeh updated hua hai ya nahi?"): HM signal 3 Dec evening sheet (disp 16:10) → v313. Nothing had reached the board between 3 Dec 00:25 and this.
 - 3 Dec 00:25 — Mihir (no text): Daily Berthing List 02.12.2026 + DPR 02.12.2026 + Programme for 03.12.2026 + HM signal 2 Dec evening sheet (disp 16:15; amended 18:30, 18:50) + 2 Dec night sheet amended (22:55) + trade notice Traffic/RP-WB/5876 dt 02.12.2026 (IGAS enrolment, SUGAM Gate) → v312.
 - 1 Dec 23:08 — Mihir (no text): HM signal 1 Dec afternoon sheet (disp 14:55 / 15:25 / 17:50) + HM signal 2 Dec night sheet (disp 18:55 / 22:00) → v311. HM change: Jiaxin IN CJ-15A 23:45, Feng Shou Hai IN CJ-16; Century Zhengzhou on no sheet.
 - 1 Dec 15:01 — Mihir (no text): Programme for 02.12.2026 (TF/SH/2102) + Daily Berthing List 01.12.2026 "_1" (identical to the morning list) + HM signal 1 Dec with rows 4–9 added (Stolt Lind RT OUT 14:30 → Zahra OJ-5; Nobler RT OUT 15:15 → GC Argon OJ-2; Princess Manissa OUT 17:45 → New Joyful CJ-7) + trade notice IT/RA/Safety/1760 dt 01.12.2026 (two-wheeler restriction put off to 01.04.2027) → v310. Meeting of 1 Dec scored: 0 of 5 with the berth; Sea Postman and Feng Shou Hai right vessel and group, other berth.
