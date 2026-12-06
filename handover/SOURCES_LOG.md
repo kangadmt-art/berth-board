@@ -2,6 +2,7 @@
 
 Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first. From v231 the header carries only the day's papers.
 
+- 6 Dec 16:25 — Mihir ("mere hisab se sab aa gaya — dekh ke batana kuch kaam hai kya"): Programme for 07.12.2026 + DPR 06.12.2026 + HM signal 6 Dec evening sheet (disp 14:25) → v315. NOT RECEIVED: list 06.12, programme 05.12.
 - 6 Dec 16:02 — Mihir ("2-3 din se update nahi kiya — check karna sab aa gaya na"): Daily Berthing List 03.12.2026 (+ "-1"), 04.12.2026, 05.12.2026 and 05.12.2026 "-1" (revised after the meeting; two more copies with the at-berth sheet only) + DPR 04.12.2026 + DPR 05.12.2026 + Programme for 04.12.2026 + Programme for 06.12.2026 (two copies) + HM signals: 2 Dec night sheet amended, 3 Dec day sheet (two issues), 3 Dec evening (already on), 4 Dec day sheet (disp 08:30) → v314. NOT RECEIVED: programme 05.12, the papers of 6 Dec, signals after 4 Dec 08:30.
 - 6 Dec 12:44 — Mihir ("yeh updated hua hai ya nahi?"): HM signal 3 Dec evening sheet (disp 16:10) → v313. Nothing had reached the board between 3 Dec 00:25 and this.
 - 3 Dec 00:25 — Mihir (no text): Daily Berthing List 02.12.2026 + DPR 02.12.2026 + Programme for 03.12.2026 + HM signal 2 Dec evening sheet (disp 16:15; amended 18:30, 18:50) + 2 Dec night sheet amended (22:55) + trade notice Traffic/RP-WB/5876 dt 02.12.2026 (IGAS enrolment, SUGAM Gate) → v312.

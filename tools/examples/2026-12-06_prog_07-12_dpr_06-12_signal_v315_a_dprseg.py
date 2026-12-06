@@ -1,0 +1,50 @@
+# ---------------- DPR const from the xlsx ----------------
+J = json.load(open('/home/claude/in04/D06.json')); rows = J[list(J.keys())[0]]
+NM = {'JIA XIN': 'Jiaxin', 'SEA POSTMAN': 'Sea Postman', 'NEW JOYFUL': 'New Joyful', 'KURUSHIMA': 'Kurushima', 'JOSCO TAICANG': 'Josco Taicang', 'FENG SHOU HAI': 'Feng Shou Hai', 'ASIAN ARORA': 'Asian Aurora', 'GC ARGON': 'GC Argon', 'TPT MIND': 'TPT Mind', 'RB LEAH': 'RB Leah', 'TRUE MARINER': 'True Mariner', 'ARISTON BULKER': 'Ariston Bulker', 'LOLO GATE': 'Lolo Gate', 'MANTA SENA': 'Manta Sena', 'DSM LONDON': 'DSM London', 'CRYSTAL LAND': 'Crystal Land', 'SAFI ALFA': 'Safi Alfa', 'AG VARVARA': 'AG Varvara', 'KATERINA K': 'Katerina K', 'PROPEL SUCCESS': 'Propel Success', 'PRINCESS MANISSA': 'Princess Manissa', 'TAI KEYSTONE': 'Tai Keystone', 'PIONEER FORTUNE': 'Pioneer Fortune', 'MARSAL': 'Marsal', 'XIN BO': 'Xin Bo', 'BUNUN MIRACEL': 'Bunun Miracle', 'BLUE SHARK': 'Blue Shark', 'XIN HAI TONG 71': 'Xin Hai Tong 71', 'REX': 'Rex', 'TUG MARIGOLD + BARGE ALAACRITY 666': 'Tug Marigold + barge Alaacrity 666', 'MEGHNA PRESTIGE': 'Meghna Prestige (salt, next call)', 'PACIFIC APEX': 'Pacific Apex', 'KM JAKARTA': 'KM Jakarta',
+      'ABOUDI': 'Aboudi D', 'MAGDA': 'Magda P', 'PATMOS JOHN': 'Patmos John', 'BOA': 'Boa', 'HORIZON CHASER': 'Horizon Chaser', 'YM THERESA': 'YM Theresa', 'SOUTHERN ANOA': 'Southern Anoa', 'NCC DANAH': 'NCC Danah', 'MARITIME GAUARDIAN': 'Maritime Guardian', 'BOCHEM SHANGHAI': 'Bochem Shanghai', 'JSW MANIGAD': 'JSW Manikgad', 'ZHENG HUI': 'Zheng Hui (pellets, next call)', 'DENIZ ID': 'Deniz ID', 'CD GLORY': 'CD Glory', 'BLUE CECIL': 'Blue Cecil', 'GLIMLIT': 'Glimlit', 'STAR NEW LONDON': 'Star New London', 'GUTIAN TRUST': 'Gutian Trust', 'TOMKAR': 'Tomkar', 'PROPEL FORTUNE': 'Propel Fortune', 'SPICA ETERNITY': 'Spica Eternity', 'STAR UNITY': 'Star Unity (balance)', 'JEN LR': 'Jen LR', 'FORTUNELIT': 'Fortunelit', 'TCI ANAND': 'TCI Anand', 'PACIFIC HARMONY': 'Pacific Harmony', 'ARISTA': 'Arista', 'SSL KRISHNA': 'SSL Krishna', 'HPC HORIZON': 'HPC Horizon', 'LPG/C. GREEN BHAVISHYA': 'Green Bhavishya (LPG/C)', 'AHINOS': 'Ahinos', 'SAEHAN OLIVIA': 'Saehan Olivia', 'PACIFIC HORIZON II': 'Pacific Horizon II', 'HUANG HUAI': 'Huang Huai', 'OCEAN PIONEER': 'Ocean Pioneer', 'CHELSEA PROVIDENCE': 'Chelsea Providence', 'GREEN SANVI': 'Green Sanvi (LPG/C)', 'MARINA L': 'Marina L', 'DARYA PRIYA': 'Dariya Priya', 'MK LAMIS': 'MK Lamis', 'AFRICAN LOON ( MV )': 'African Loon', 'SHENG TAI ( DV )': 'Sheng Tai', 'CAPTAINANNIS L': 'Captainannis L', 'LPG/C KRUIBEKE': 'Kruibeke (LPG/C)', 'NO. 5 OCEAN PIONEER': 'No.5 Ocean Pioneer', 'YC AZALEA': 'YC Azalea', 'NOBLAR': 'Nobler', 'SHREE KRISHNA IX': 'Shree Krishna IX', 'CRYSTAL O': 'Crystal O', 'LOLO GATE': 'Lolo Gate', 'LANNA NAREE': 'Lanna Naree (reload)'}
+LOC = {'CJ-15 A': 'CJ-15A', 'CJ-15 B': 'CJ-15A', 'T.T-1': 'TT-1', 'T.T-2': 'TT-2', 'T.T-3': 'TT-3', 'MRG 3': 'MS', 'MRG 2': 'MS'}
+def num(x):
+    try: return float(str(x).replace(',', ''))
+    except Exception: return 0.0
+agg = {}; order = []
+for r in rows:
+    p = [('' if x is None else str(x).strip()) for x in r] + [''] * 24
+    loc = re.sub(r'\s+', ' ', p[0]); loc = LOC.get(loc, loc)
+    if not re.match(r'^(CJ-\d+A?|MS|OJ-\d|TT-\d)$', loc) and not (loc == 'BA' and 'KRISHNA' in p[1]): continue
+    nm = re.sub(r'\s+', ' ', re.sub(r'^(MV|MT)\s*-\s*', '', p[1])).strip()
+    if not nm or 'VACANT' in nm: continue
+    if (loc, nm) in {('CJ-14', 'GLIMLIT'), ('CJ-6', 'KATERINA K'), ('CJ-7', 'DARYA PRIYA')}: continue   # the stale half of a vessel that shifted on 5 Dec
+    if 'SHIFTED CJ 01' in p[20] or ('SHIFTED TO OTB' in p[20] and loc == 'OJ-3'): continue      # the stale half of a vessel that shifted (Propel Success at CJ-7, YC Azalea at OJ-3)
+    n = NM.get(nm, ' '.join(w.capitalize() for w in nm.split()))
+    k = (loc, n)
+    if k not in agg: agg[k] = dict(loc=loc, n=n, ie=p[2], c=[], l24=0, upto=0, bal=0, g=[0, 0, 0], hk=0, rem=[]); order.append(k)
+    a = agg[k]; a['c'].append(p[3].title()); a['l24'] += num(p[6]); a['upto'] += num(p[9]); a['bal'] += num(p[12])
+    for i in range(3): a['g'][i] += int(num(p[13 + i]))
+    a['hk'] += int(num(p[16]))
+    if p[20]: a['rem'].append(re.sub(r'\s+', ' ', p[20]))
+X = {'Katerina K': dict(rate=6600), 'Patmos John': dict(partial=1, comm='12-05 14:40'), 'Boa': dict(partial=1, comm='12-06 04:15'), 'Magda P': dict(partial=1, comm='12-06 02:45'), 'Dariya Priya': dict(rate=6120), 'Manta Sena': dict(partial=1, comm='12-05 11:30')}
+CN = {'Glimlit': 'Rice + lentils in bags', 'CD Glory': 'Hardwood logs', 'Blue Cecil': 'Timber logs', 'Fortunelit': 'Sugar + rice bags', 'Sea Postman': 'Ball clay', 'New Joyful': 'Petcoke', 'Josco Taicang': 'Project / steel cargo', 'Manta Sena': 'Rice bags', 'DSM London': 'Rice bags + wheat flour + sugar bags', 'Katerina K': 'Kaolin + bentonite J-bags + soya bean meal', 'Blue Shark': 'Rice bags + wheat flour + sugar bags', 'AG Varvara': 'Pine logs', 'Xin Hai Tong 71': 'Packaged steel & project cargo', 'Tug Marigold + barge Alaacrity 666': 'Coated steel pipes', 'Rex': 'Ball clay', 'Marsal': 'Rice bags & fabric rolls', 'Princess Manissa': 'Rock phosphate'}
+ROWS = []
+for k in order:
+    a = agg[k]; l24, upto, bal = int(round(a['l24'])), int(round(a['upto'])), int(round(a['bal']))
+    c = CN.get(a['n'], ' + '.join(dict.fromkeys(a['c'])))
+    note = '{:,} in 24 h'.format(l24) + (' on %d hooks' % a['hk'] if a['hk'] else '') + ' — {:,} done, {:,} left'.format(upto, bal)
+    x = X.get(a['n'], {})
+    if bal > 0 and l24 > 0 and not x.get('partial'): note += ' → about ' + eta(bal, l24) + ' at this rate'
+    if x.get('rate') and bal > 0: note += ' → about ' + eta(bal, x['rate']) + ' at ' + '{:,}'.format(x['rate']) + ' a day'
+    if a['rem']: note += ' · ' + ' · '.join(a['rem'])
+    d = {'loc': a['loc'], 'n': a['n'], 'ie': a['ie'], 'c': c, 'l24': l24, 'upto': upto, 'bal': bal, 'g': '/'.join(str(v) for v in a['g']) if sum(a['g']) else '', 'hk': a['hk']}
+    d.update(x); d['note'] = note; ROWS.append(d)
+print(len(ROWS), 'DPR rows'); print([(r['loc'], r['n'], r['l24'], r['bal']) for r in ROWS if r['loc'].startswith('CJ')])
+a = B.s.index("const DPR={d:'05.12.2026'"); e = B.s.index("\n ]};\n", a) + len("\n ]};")
+old = B.s[a:e].split('\n'); ri = next(i for i, l in enumerate(old) if l.startswith(' rows:[')); keep = old[2:ri]
+B.s = B.s[:a] + ("const DPR={d:'06.12.2026',asOf:'12-06 07:00',src:'DPA Traffic Dept Daily Performance Report, position 0700 hrs 6 Dec (xlsx from Mihir, 6 Dec 16:25)',\n"
+ " tot:{dry:144753,dryL:106404,dryU:38349,ms:10519,kict:29373,tuna:8400,oj:92845,vad:305905,all:591795,gangs:'PR 27 · TR 2 · 41 + 12W gangs demanded / 41 + 12W supplied',rakes:'2 released (previous 3, indent 3, balance 4)',wb:943,sail:'5 Dec: Tomkar CJ-4 10:20'},\n"
+ + "\n".join(keep) + ("\n" if keep else "") + " rows:[\n  " + ",\n  ".join(js(r) for r in ROWS) + "\n ]};") + B.s[e:]
+outs = []
+for f, d, at in [('D06', '06.12', '12-06 07:00')]:
+    out = subprocess.run(['python3', '-I', '/home/claude/berth-board/tools/barge_from_dpr.py', '/home/claude/in04/%s.txt' % f, d, at], capture_output=True, text=True).stdout.rstrip('\n')
+    assert out.startswith("  {d:'%s'" % d) and out.endswith("]},"), out[-300:]
+    outs.append(out.replace("n:'Aboudi',", "n:'Aboudi D',").replace("ag:'Jm Baxi'", "ag:'JM Baxi'").replace("n:'Darya Priya'", "n:'Dariya Priya'").replace("n:'Mk Lamis'", "n:'MK Lamis'").replace("n:'Jen Lr'", "n:'Jen LR'"))
+out = "\n".join(outs)
+B.rep("const MSWORK={days:[\n", "const MSWORK={days:[\n" + out + "\n")

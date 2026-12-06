@@ -88,3 +88,5 @@ Timber tab (Mihir, 28 Nov 17:09): the country only — no port name.
 ### When several days of papers come together (6 Dec)
 
 Do not replay each day. Put the newest list and the newest DPR on the board, take the sailing hours of the days in between from the DPRs (their remarks and the sailing table), and mark every move that has no signal sheet as an estimate. Score only the meetings for which a call was sent before the meeting; the others get a row in the meeting log with no call. Rebuild the oil-jetty and Tuna blocks from the newest list in one go instead of turning each jetty.
+
+Apply a new day's papers on the UNTRIMMED backup of the last version (`bak_vNNN_untrimmed.html`), not on the trimmed board: the trim drops berth rows that the next DPR still corrects. Trim again at the end.

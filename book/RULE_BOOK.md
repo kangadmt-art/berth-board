@@ -230,6 +230,9 @@ The papers of 3 to 5 Dec reached the board together on 6 Dec. Only the meeting o
 5. **The GFPL berth (CJ-9) takes vessels outside the priority lines.** After Propel Fortune (pellets), Blue Cecil (timber logs) went there two days after arrival. The board does not project CJ-9 or CJ-10.
 6. **The port shifts a working vessel to free the berth another cargo needs.** Dariya Priya (logs) goes CJ-7 → CJ-16 so that Magda P (fertiliser, Govt) gets CJ-7; Katerina K went CJ-6 → CJ-15A; Glimlit CJ-14 → CJ-4. The vessel keeps her priority and her ETC.
 7. **A 24-hours vessel with cargo left goes back on the waiting sheet** with her 6.5K and General numbers (Star Unity: 10,431 MT in 24 hours, 31,569 left).
+8. **Programme 07.12 (meeting of 6 Dec): completion is declared when the DPR pace finishes the vessel inside the window.** CD Glory (pace end 7 Dec 10:00, list ETC 9 Dec 21:44) and Patmos John (pace end 7 Dec 15:40) were both declared for the window 6 Dec 18:00 → 7 Dec 18:00. The engine's test is widened from "within 12 hours of the window opening" to "within 22 hours".
+9. **A programmed berth can go to another vessel the next day.** Programme 06.12 gave CJ-8 HP(50K) to Lem Gladiolus; programme 07.12 gives the same berth to Eternal Stars at HP(50K) and Lem Gladiolus is on no paper. Until a signal sheet brings a vessel in, a programmed berthing is not certain.
+10. **The SAAGAR place CD Glory leaves went to HTK Fortune, not to SGR 1 / SGR 2.** She is not on list 05.12; taken as a SAAGAR bulk vessel until list 06.12 is seen. Sohar (Govt, urea) was programmed "CJ-07" on panels 41½–49¾, which are CJ-6: go by the panels.
 
 ## 1. Priority places (in this order)
 
