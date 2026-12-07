@@ -2,6 +2,7 @@
 
 Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first. From v231 the header carries only the day's papers.
 
+- 7 Dec 13:52 — Mihir (no text): Programme for 08.12.2026 + Daily Berthing List 07.12.2026 "_1" (revised after the meeting) + scanned DC circular MR/SH/1120/2026 dt 4.12.2026, permissible draught Jan–Mar 2027 (5 pages) → v317; call of 7 Dec scored 1 of 4.
 - 7 Dec 10:11 — Mihir (no text, before the meeting): Daily Berthing List 07.12.2026 + DPR 07.12.2026 + HM signal 6 Dec evening sheet as amended (disp 16:55) + HM signal 7 Dec day sheet (disp 06:45) and its amendment (07:44) → call sent 10:15, v316.
 - 6 Dec 16:25 — Mihir ("mere hisab se sab aa gaya — dekh ke batana kuch kaam hai kya"): Programme for 07.12.2026 + DPR 06.12.2026 + HM signal 6 Dec evening sheet (disp 14:25) → v315. NOT RECEIVED: list 06.12, programme 05.12.
 - 6 Dec 16:02 — Mihir ("2-3 din se update nahi kiya — check karna sab aa gaya na"): Daily Berthing List 03.12.2026 (+ "-1"), 04.12.2026, 05.12.2026 and 05.12.2026 "-1" (revised after the meeting; two more copies with the at-berth sheet only) + DPR 04.12.2026 + DPR 05.12.2026 + Programme for 04.12.2026 + Programme for 06.12.2026 (two copies) + HM signals: 2 Dec night sheet amended, 3 Dec day sheet (two issues), 3 Dec evening (already on), 4 Dec day sheet (disp 08:30) → v314. NOT RECEIVED: programme 05.12, the papers of 6 Dec, signals after 4 Dec 08:30.
