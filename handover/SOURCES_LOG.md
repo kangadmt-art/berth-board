@@ -2,6 +2,7 @@
 
 Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first. From v231 the header carries only the day's papers.
 
+- 9 Dec 17:52 — Mihir (no text): Programme for 09.12.2026 + Programme for 10.12.2026 + Daily Berthing List 09.12.2026 and "_1" (revised) + DPR 09.12.2026 + a second copy of list 08.12.2026 + HM signals 8 Dec day (amended 12:25), night (disp 16:50, 20:15) + DPA Tide Tables 2027 booklet (scan, 20 pages — Government of India copyright, not archived here) → v320; call of 8 Dec scored 1 of 4.
 - 8 Dec 10:09 — Mihir (no text, before the meeting): Daily Berthing List 08.12.2026 + DPR 08.12.2026 + HM signals 7 Dec night (disp 22:15), 8 Dec morning (disp 21:30) and its amendment (05:50 / 06:10), 8 Dec day (disp 08:56) → call sent 10:12, v318.
 - 7 Dec 13:52 — Mihir (no text): Programme for 08.12.2026 + Daily Berthing List 07.12.2026 "_1" (revised after the meeting) + scanned DC circular MR/SH/1120/2026 dt 4.12.2026, permissible draught Jan–Mar 2027 (5 pages) → v317; call of 7 Dec scored 1 of 4.
 - 7 Dec 10:11 — Mihir (no text, before the meeting): Daily Berthing List 07.12.2026 + DPR 07.12.2026 + HM signal 6 Dec evening sheet as amended (disp 16:55) + HM signal 7 Dec day sheet (disp 06:45) and its amendment (07:44) → call sent 10:15, v316.
