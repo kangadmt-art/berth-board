@@ -2,6 +2,7 @@
 
 Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first. From v231 the header carries only the day's papers.
 
+- 10 Dec 20:53 — Mihir (no text): Programme for 11.12.2026 + Daily Berthing List 10.12.2026 (revised after the meeting) + HM signal 10 Dec night sheet as amended (disp 20:35) + office order Traffic/Safety/5779 dt 09.12.2026 (Incident Investigation Sub-Committee) + DPA holiday list 2027 circular GA/GN/5115/20/3761 dt 10.12.2026 (not archived — staff name in the inward stamp) → v322; call of 10 Dec scored 2 of 4.
 - 10 Dec 11:46 — Mihir (no text beyond the pasted note): Daily Berthing List 10.12.2026 + DPR 10.12.2026 + HM signal 10 Dec day sheet (disp 08:10) + Kandla Timber Vessel's Position dated 09.12.26 (pasted) → call sent 11:50, v321.
 - 9 Dec 17:52 — Mihir (no text): Programme for 09.12.2026 + Programme for 10.12.2026 + Daily Berthing List 09.12.2026 and "_1" (revised) + DPR 09.12.2026 + a second copy of list 08.12.2026 + HM signals 8 Dec day (amended 12:25), night (disp 16:50, 20:15) + DPA Tide Tables 2027 booklet (scan, 20 pages — Government of India copyright, not archived here) → v320; call of 8 Dec scored 1 of 4.
 - 8 Dec 10:09 — Mihir (no text, before the meeting): Daily Berthing List 08.12.2026 + DPR 08.12.2026 + HM signals 7 Dec night (disp 22:15), 8 Dec morning (disp 21:30) and its amendment (05:50 / 06:10), 8 Dec day (disp 08:56) → call sent 10:12, v318.

@@ -237,6 +237,11 @@ The papers of 3 to 5 Dec reached the board together on 6 Dec. Only the meeting o
 12. **The vacant Bitumen place is not always given to the 6.5K line.** Glimlit got it on 2 Dec; on 7 Dec, with Paiwan Ace and African Tiger first on that line, the berth Glimlit left went to the Coastal place instead.
 13. **CJ-9 and CJ-10 (GFPL) run their own queue**, outside the priority lines: Blue Cecil, then Cleantec (SGR 7) at CJ-9; Seagautam (coal) at CJ-10. The board does not project them.
 14. **The programme stands over the list, even a list issued the next morning.** List 07.12 printed African Tiger at CJ-13; programme 07.12 had HTK Fortune; the revised list restored HTK Fortune. HTK Fortune (salt, SGR 8) got the SAAGAR BULK place — the team's rule held. (Corrected 8 Dec: the "shifting to TT-04" remark on programme 08.12 was Magda P's — she goes to Tuna for her DAP parcel; Eternal Stars simply was not declared at that meeting.)
+15. **Programme 09.12: when two SAAGAR places open in one window they go to SGR 1 and SGR 2.** African Tiger took Dariya Priya's place and Paiwan Ace the place HTK Fortune (salt) left; the "bulk place" idea did not keep a log vessel out.
+16. **Programme 10.12: the 30K line enters through ANY vacant head** — Govt, Coastal, 24 hours ("24HRS(30K)") and HP, four vessels in one programme; a vessel that arrived the day before (Arcadia) got one.
+17. **A norm vessel is declared when the DPR pace finishes her inside the window, even if her list ETC is a few hours outside it** (HTK Fortune, Sohar). Not every such vessel is, though: Deniz ID (bags, 4,936 MT left) was not declared on 10 Dec.
+18. **Programme 11.12: "GOV (25K) · PROVISIONAL".** The Govt place was given to PVT Aroma (salt, quoting 25K) provisionally, with no 30K vessel on the list; the harbour master's sheet the same evening brought another vessel (Marina L, agent's account) to the same panels. A provisional berth is not a berth until the signal.
+19. **"SPACE" as a category:** Star Unity (rice, 6.5K 6, GEN 16) was given CJ-6 behind Sohar under "SPACE" — outside the lines, ahead of African Pheasant (6.5K 1). And a General vessel whose readiness is given on the day (Royal O, reported 8 Nov, ready 10 Dec, GEN 2) can be programmed the same day.
 
 ## 1. Priority places (in this order)
 
