@@ -134,3 +134,5 @@ Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first.
 - 12 Dec 11:24 (Mihir, chat, no text, before the meeting) → board v324: Daily Berthing List 12.12.2026 · DPR 12.12 (0700) · HM "morning signal, amendment" for 12 Dec (disp 22:00 on 11 Dec) · HM amendment sheet of 11 Dec re-dispatched 17:36 / 18:08 — all in `data/2026-12-12/`. Call for the meeting of 12 Dec sent to Mihir at 11:27.
 
 - 12 Dec 13:38 (Mihir, chat, no text, after the meeting) → board v325: PROGRAM FOR 13.12.2026 (xlsx; header inside still says 12.12) · Daily Berthing List 12.12.2026 as revised — in `data/2026-12-12/`.
+
+- 12 Dec 21:59 (Mihir, chat, no text) → board v326: HM signal sheet 12 Dec, night moves (disp 16:00, amended 16:35 / 19:20) — `data/2026-12-12/hm_12dec_night_sheet_1600.jpg`. The programme 13.12 and list 12.12 xlsx sent with it are re-saves of the afternoon files (same contents) — not archived twice.
