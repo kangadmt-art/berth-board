@@ -9,7 +9,7 @@ const {chromium}=require('/opt/npm-tools/node_modules/playwright');const fs=requ
  const names=['V','W','AG','IE','LOA','REP','ETA','DPR','MSWORK','TUNA','TUNA_OCC','LIQ','TIMBER','MV','MEETLOG','PREDLOG','MYLOG','LEARN','NOTICES','NOW','UPDATED','agOf'];
  const expose="\n;window.__db={};"+names.map(n=>"try{window.__db."+n+"="+n+";}catch(e){window.__db.__miss=(window.__db.__miss||'')+' "+n+"';}").join('')+"\n";
  const k=s.lastIndexOf('})();'); if(k<0){console.error('end of the board script not found');process.exit(1);} s=s.slice(0,k)+expose+s.slice(k); // the board's code is one function: the names are only visible inside it
- const tmp=path.join(os.tmpdir(),'board_db_'+process.pid+'.html'); fs.writeFileSync(tmp,s);
+ const tmp=path.join(os.tmpdir(),'board_db_'+process.pid+'.html'); fs.writeFileSync(tmp,'\ufeff'+s); // BOM: without it the browser sometimes guessed the encoding of the temp file wrong (the board's meta charset sits past the first 1024 bytes) and the whole book came out as mojibake — seen at v315, v319, v329, v330
  const b=await chromium.launch();const p=await b.newPage();const errs=[];p.on('pageerror',e=>errs.push(String(e)));
  await p.goto('file://'+tmp);await p.waitForTimeout(2500);
  const db=await p.evaluate(()=>{

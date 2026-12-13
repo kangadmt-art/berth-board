@@ -144,3 +144,5 @@ Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first.
 - 13 Dec 22:56 / 22:57 (Mihir, chat, with a screenshot of the timber record) → board v328: the daily discharge rate of a timber vessel must not count cargo taken off by barge; Dariya Priya corrected from the DPRs (20,785 CBM by barge), AG Varvara flagged (quantity asked).
 
 - 13 Dec 23:02 (Mihir, chat) → board v329: barge start date, barge average and berth average shown apart on the Timber tab (Dariya Priya from DPR 21.11 / 04.12 / 05.12; Spica Eternity from DPR 05.12 onward; AG Varvara: no barge line on any DPR on file).
+
+- 13 Dec 23:13 (Mihir, chat, no text) → board v330: HM signal sheet 13 Dec late night (disp 22:55) — `data/2026-12-13/hm_13dec_late_night_sheet_2255.jpg` · Gazette of India Extraordinary No. 745, G.S.R. 815(E) dt 16.09.2026, Merchant Shipping (Regulation of Entry of Ships into Coastal Waters) Rules, 2026 — `circ/2026-09-16_ms-entry-of-ships-into-coastal-waters-rules-2026-gsr-815e.pdf`.
