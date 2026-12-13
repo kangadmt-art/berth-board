@@ -140,3 +140,5 @@ Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first.
 - 13 Dec 22:23 (Mihir, chat) → load-port Daily Loading Report, MV African Gannet (6th day; 10,612 CBM loaded) — Mihir 22:24: "isko ignore karo". Not on the board, not archived.
 - 13 Dec 22:26 (Mihir, chat, no text) → re-send of the HM sheet 12 Dec (disp 16:00), programme 13.12 and list 12.12 revised: identical to the papers of 12 Dec — nothing done.
 - 13 Dec 22:41 (Mihir, chat, no text, after the meeting) → board v327: PROGRAM FOR 14.12.2026 · DPR 13.12 (0700) · HM signal 13 Dec day sheet (disp 13:25, amended 14:05 / 14:45 / 15:05) · HM signal 13 Dec night sheet (disp 16:40, amended 19:30) — in `data/2026-12-13/`. No berthing list for 13.12.
+
+- 13 Dec 22:56 / 22:57 (Mihir, chat, with a screenshot of the timber record) → board v328: the daily discharge rate of a timber vessel must not count cargo taken off by barge; Dariya Priya corrected from the DPRs (20,785 CBM by barge), AG Varvara flagged (quantity asked).
