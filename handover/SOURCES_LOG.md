@@ -142,3 +142,5 @@ Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first.
 - 13 Dec 22:41 (Mihir, chat, no text, after the meeting) → board v327: PROGRAM FOR 14.12.2026 · DPR 13.12 (0700) · HM signal 13 Dec day sheet (disp 13:25, amended 14:05 / 14:45 / 15:05) · HM signal 13 Dec night sheet (disp 16:40, amended 19:30) — in `data/2026-12-13/`. No berthing list for 13.12.
 
 - 13 Dec 22:56 / 22:57 (Mihir, chat, with a screenshot of the timber record) → board v328: the daily discharge rate of a timber vessel must not count cargo taken off by barge; Dariya Priya corrected from the DPRs (20,785 CBM by barge), AG Varvara flagged (quantity asked).
+
+- 13 Dec 23:02 (Mihir, chat) → board v329: barge start date, barge average and berth average shown apart on the Timber tab (Dariya Priya from DPR 21.11 / 04.12 / 05.12; Spica Eternity from DPR 05.12 onward; AG Varvara: no barge line on any DPR on file).
