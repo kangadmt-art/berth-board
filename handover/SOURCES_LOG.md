@@ -156,3 +156,5 @@ Moved off the board on 21 Nov (Mihir: the header showed too much). Newest first.
 - 16 Dec 11:09 (Mihir, chat, no text; before the meeting of 16 Dec) → board v333: berthing list 16.12 (as at 0700) — `data/2026-12-16/Daily_Berthing_List_16.12.2026.xlsx`. Call for 16 Dec completed and sent at 11:14: Team Bravo CJ-16, Topaz Tobol CJ-15A.
 
 - 16 Dec 23:34 (Mihir, chat, no text; after the meeting of 16 Dec) → board v334: programme 17.12 (TF/SH/2102 dt 16.12.2026) — `data/2026-12-16/20261216_PROGRAM_FOR_17.12.2026.xlsx` · berthing list 16.12, revised after the meeting (saved 13:56) — `Daily_Berthing_List_16.12.2026_revised.xlsx`. Call of 16 Dec scored 1 of 2. Advance call for the meeting of 17 Dec sent at 23:42 (Marina L CJ-2).
+
+- 17 Dec 10:12 (Mihir, chat, no text; before the meeting of 17 Dec) → board v335: DPR 17.12 (0700) — `data/2026-12-17/DPR_17-12-2026.xlsx` · HM amendment signal 17 Dec (disp 03:25, signed Capt Sachin) — `hm_17dec_amendment_0325.jpg`. Firm call for the meeting of 17 Dec sent at 10:18 (SN Opal CJ-15, Marina L CJ-2).
