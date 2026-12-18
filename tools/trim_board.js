@@ -32,7 +32,8 @@ const js=o=>o===null||o===undefined?'null':typeof o==='number'?String(o):typeof 
  const pd=[];[...drop].forEach(i=>{const l=lines[i];const g=k=>{const m=l.match(new RegExp("\\b"+k+":'((?:[^'\\\\]|\\\\.)*)'"));return m?m[1]:'';};if(!/^(9|10)$/.test(g('b')))return;
   const n=g('n'),bn=n.replace(/ \(.*$/,''),mf=g('f'),qm=l.match(/\bq:([0-9.]+)/);const blk=(s.indexOf('const PPP_DONE=[')>0)?s.slice(s.indexOf('const PPP_DONE=[')).split('\n];')[0]:'';if(blk.includes("{n:'"+bn+"',")&&blk.includes("mf:'"+mf+"'"))return;
   const agm=s.match(new RegExp("'"+n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+"':'([A-Z][^']*)'"));
-  pd.push(" {n:'"+bn+"',b:'"+g('b')+"',c:'"+g('c')+"',q:"+(qm?qm[1]:0)+",ie:'',ag:'"+(agm?agm[1]:'')+"',mf:'"+mf+"',out:'"+g('t')+"'"+(/\best:1/.test(l)?',est:1':'')+"}");});
+  const iem=s.match(new RegExp("'"+n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+"':'(IMP|EXP)'")); // 18 Dec: the I/E from the board's own I/E map (Amyntor came out blank)
+  pd.push(" {n:'"+bn+"',b:'"+g('b')+"',c:'"+g('c')+"',q:"+(qm?qm[1]:0)+",ie:'"+(iem?iem[1]:'')+"',ag:'"+(agm?agm[1]:'')+"',mf:'"+mf+"',out:'"+g('t')+"'"+(/\best:1/.test(l)?',est:1':'')+"}");});
  // an HP vessel that leaves V goes into HP_LOG first (the HP bid panel's record of winning quotes — Mihir, 22 Nov)
  const hd=[];[...drop].forEach(i=>{const l=lines[i];const g=k=>{const m=l.match(new RegExp("\\b"+k+":'((?:[^'\\\\]|\\\\.)*)'"));return m?m[1]:'';};if(g('cat')!=='HP'||/\bslot:'/.test(l)||/\bvia:'/.test(l)||/\best:1/.test(l))return;const nm=l.match(/\bnm:(\d+)/);if(!nm)return;
   const n=g('n'),bn=n.replace(/ \(.*$/,''),mf=g('f'),qm=l.match(/\bq:([0-9.]+)/);const blk=(s.indexOf('const HP_LOG=[')>0)?s.slice(s.indexOf('const HP_LOG=[')).split('\n];')[0]:'';if(!blk||(blk.includes("{n:'"+bn+"',")&&blk.includes("f:'"+mf+"'")))return;
