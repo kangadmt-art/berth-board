@@ -538,6 +538,15 @@ table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card
 <li>The board's call for that meeting is scored against it: named right, berth right.</li>
 <li>The call is never rebuilt after the meeting hour.</li>
 </ul>
+<p>### Two parts, always — the call first, then the result <i>(Mihir, 25 Dec 00:04)</i></p>
+<p>Papers do not always come in order. A result — a programme, a list revised after the meeting, an evening signal sheet that berths a vessel — can reach the board together with the papers it should have been called from, or before them, or alone. <b>The board then works in two parts, and never the other way round.</b></p>
+<p>1. <b>Part 1 — the call.</b> Before the result is applied, the board makes its call from the papers that existed before the meeting or the movement.</p>
+<p>   - <b>The engine's own call is always taken</b>: only the earlier papers are put on the board, <code>node tools/meeting_call.js &lt;board&gt; x</code> is run, and what it prints is written into the meeting log as <code>eng</code> with its hour (<code>engAt</code>). It is code and cannot see the result, so it is a true blind call.</p>
+<p>   - <b>The board's own judgment</b> on top of it (<code>call</code>) is added only if the result has really not been read — a spreadsheet not yet opened. If the result is a photo already in front of the board (a signal sheet), the engine's call stands as the call and the log says: <i>blind call — engine only; the result was already in view</i>.</p>
+<p>   - The call is sent to Mihir with its hour, as every call is.</p>
+<p>2. <b>Part 2 — the result.</b> Only then is the result applied and both calls are scored: the one sent and the engine alone.</p>
+<p><b>No meeting and no berthing by signal is left without a call.</b> A vessel berthed by a signal sheet outside the programme is written into <code>got</code> of the meeting before it, marked <code>1</code> in the third place, and counts in the score like any other. When several days come together, each day is taken in turn: that day's list and DPR are put on the board, the engine's call is taken, and only then is that day's programme applied and scored. The rule of 6 Dec further down ("do not replay each day") now holds only for the detail pages — oil jetties, Tuna, signal sheets.</p>
+<p>The accuracy page shows the two side by side — <b>the call sent</b> and <b>the engine alone</b> — so that it is always known which of the two is doing better, and by how much.</p>
 <h3>5. Harbour master's signal sheets (photos)</h3>
 <ul>
 <li>Each row: pilot, hour, IN / OUT / SHIFT, vessel, from, to.</li>
@@ -580,7 +589,7 @@ table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card
 <p>What Mihir wants on the Timber tab is the <b>country</b> the cargo comes from (28 Nov); the port is secondary — fill <code>from</code> first, <code>lp</code> when known.</p>
 <p>Timber tab (Mihir, 28 Nov 17:09): the country only — no port name.</p>
 <p>### When several days of papers come together (6 Dec)</p>
-<p>Do not replay each day. Put the newest list and the newest DPR on the board, take the sailing hours of the days in between from the DPRs (their remarks and the sailing table), and mark every move that has no signal sheet as an estimate. Score only the meetings for which a call was sent before the meeting; the others get a row in the meeting log with no call. Rebuild the oil-jetty and Tuna blocks from the newest list in one go instead of turning each jetty.</p>
+<p>Do not replay each day. Put the newest list and the newest DPR on the board, take the sailing hours of the days in between from the DPRs (their remarks and the sailing table), and mark every move that has no signal sheet as an estimate. ~~Score only the meetings for which a call was sent before the meeting; the others get a row in the meeting log with no call.~~ <i>(changed 25 Dec: every meeting gets a call first — the engine's own, made before that day's programme is applied — and is scored; see "Two parts, always" above.)</i> Rebuild the oil-jetty and Tuna blocks from the newest list in one go instead of turning each jetty.</p>
 <p>Apply a new day's papers on the UNTRIMMED backup of the last version (<code>bak_vNNN_untrimmed.html</code>), not on the trimmed board: the trim drops berth rows that the next DPR still corrects. Trim again at the end.</p></div></section>
 </div>
 <script>
