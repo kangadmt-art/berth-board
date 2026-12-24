@@ -15,7 +15,7 @@ const {chromium}=require('/opt/npm-tools/node_modules/playwright');const fs=requ
  const db=await p.evaluate(()=>{
   const D=window.__db; if(D.__miss)console.warn('missing blocks:'+D.__miss); const pad=x=>String(x).padStart(2,'0');
   const iso=t=>{if(t==null||isNaN(t))return null;const d=new Date(Date.UTC(2026,9,25,0,0)+t*36e5);return d.getUTCFullYear()+'-'+pad(d.getUTCMonth()+1)+'-'+pad(d.getUTCDate())+' '+pad(d.getUTCHours())+':'+pad(d.getUTCMinutes());};
-  const md=x=>x?('2026-'+x):null; // 'MM-DD HH:MM' -> '2026-MM-DD HH:MM'
+  const md=x=>x?((+x.slice(0,2)<=6?'2027-':'2026-')+x):null; // 'MM-DD HH:MM' -> 'YYYY-MM-DD HH:MM' — months 01 to 06 are 2027, as in the board's h() (v356)
   const ag=n=>{try{return D.agOf?D.agOf(n):(D.AG[n]||'');}catch(e){return D.AG[n]||'';}};
   const g=n=>{const x=window.__dbg.gearOf(n);return window.__dbg.gearTxt(x);};
   const S=window.__S||[];
