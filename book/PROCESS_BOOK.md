@@ -18,6 +18,7 @@ What is done with each paper, step by step. The aim: papers go into the data boo
 - **The list as revised after the meeting** shows who joined a line after the meeting (30 Nov: Sea Postman and Tomkar joined the 24-hours line; New Joyful and Zheng Hui the 30K line). Read it against the morning list — the differences are tomorrow's bidders.
 - New vessel: add her record, and look up her gear once.
 - A vessel that has left the list has sailed; her exact hour comes from the DPR.
+- **With every list, bring `LIST_ASK` up to date BEFORE the engine is run for the call** *(26 Dec)* — the berths a remark names ("CJ-16.", "CJ-13 TO 16", "CJ 07 TO 09"); the engine does not read the remark itself. Also enter the norms the at-berth sheet prints on the quay rows.
 - **With every list, set `LIST_ASOF`** *(v360, 25 Dec)* — the hour the list was saved, beside `NOW` on the board. The engine uses it for one thing: a DPR over 36 hours old is set aside only when a list at least 12 hours newer is on the board. On a day with no list and no DPR (a holiday) the last DPR's rates stay in use.
 
 ## 3. Daily performance report — DPR (position 0700)
@@ -55,6 +56,8 @@ Papers do not always come in order. A result — a programme, a list revised aft
 The accuracy page shows the two side by side — **the call sent** and **the engine alone** — so that it is always known which of the two is doing better, and by how much.
 
 **A day with no list and no DPR** *(25 Dec)*: the call is still made — from the last programme and the signal sheets, with the engine's own call beside it. Say plainly that the rates are a day older; for 25K / 30K quote vessels take the quoted rate, not the last day seen.
+
+**The hour written in a message is the hour on the clock** *(26 Dec)*: read the clock (`date`) before writing "sent at …" — three calls in two days carried an hour a few minutes ahead of the real one.
 
 ## 5. Harbour master's signal sheets (photos)
 
